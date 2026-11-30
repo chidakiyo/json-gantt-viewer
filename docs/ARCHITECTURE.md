@@ -2,7 +2,7 @@
 
 `src/Gantt Viewer.dc.html` は単一ファイル。`class Component` の中に、描画に必要なロジックがすべて素の JavaScript として入っている。UI は `React.createElement`（`e(...)`）で構築。状態は `this.state`、テーマは合成後の `T`。
 
-外部 JSON 未読込時は内蔵サンプル（`_defProjects` 等）を表示。`normalizeDoc()` を通した JSON があればそちらを優先。
+外部 JSON 未読込時は内蔵サンプル（`_defProjects` 等）を表示（日付は `_shiftSample` で本日に追従、DECISIONS §12）。`normalizeDoc()` を通した JSON があればそちらを優先。
 
 ## データフロー
 
